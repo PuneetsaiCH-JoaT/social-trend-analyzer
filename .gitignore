@@ -1,0 +1,13 @@
+# Environment secrets — NEVER push API tokens to GitHub
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated data
+data/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
